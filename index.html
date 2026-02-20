@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sri Lanka Tourism Statistics</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #ffffff;
+            color: #0b0c0c;
+        }
+
+        /* Top Context Bar */
+        header {
+            background-color: #f3f2f1;
+            border-bottom: 1px solid #b1b4b6;
+            padding: 14px 40px;
+        }
+
+        .header-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .header-title {
+            font-size: 18px;
+            font-weight: 600;
+        }
+
+        .header-sub {
+            font-size: 14px;
+            color: #505a5f;
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 0 40px;
+        }
+
+        .intro {
+            font-size: 16px;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+        /* Dashboard Frame */
+        .dashboard-wrapper {
+            width: 100%;
+            height: calc(100vh - 140px);
+        }
+
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 20px;
+            }
+
+            header {
+                padding: 12px 20px;
+            }
+
+            .dashboard-wrapper {
+                height: calc(100vh - 120px);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="header-inner">
+        <div class="header-title">
+            Sri Lanka – Tourism Statistics
+        </div>
+        <div class="header-sub">
+            Interactive Tourist Arrivals Dashboard
+        </div>
+    </div>
+</header>
+
+<div class="container">
+
+    <div class="intro">
+        This interactive dashboard presents daily and monthly tourist arrivals in Sri Lanka, including year-over-year performance analysis.
+    </div>
+
+    <div class="dashboard-wrapper">
+        <iframe 
+            title="Tourist Arrivals Report"
+            src="https://app.powerbi.com/view?r=eyJrIjoiZmNhYjNlMTAtYmZlZS00ZjBlLTk5ZGEtOWUzNGVjMzYzYTlmIiwidCI6IjY0OWQ1ZWM0LWI5MWUtNGM0NS1iODY1LWZmNDFhMDk4OWRhNiIsImMiOjZ9"
+            allowFullScreen="true">
+        </iframe>
+    </div>
+
+</div>
+
+</body>
+</html>
